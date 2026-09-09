@@ -16,7 +16,7 @@ const firaBody = Fira_Code({
 });
 
 const description =
-  "Jeremy Flint — MIT sophomore in AI & Decision Making, interested in building and evaluating safe, capable multi-agent systems.";
+  "Jeremy Flint — MTS at xAI working on data and pretraining, on leave from MIT.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zflint.com"),
@@ -32,12 +32,11 @@ export const metadata: Metadata = {
     "Jeremy Flint",
     "zflint",
     "MIT",
-    "AI & Decision Making",
-    "AI safety",
-    "multi-agent systems",
-    "agent evaluation",
+    "xAI",
+    "pretraining",
+    "post-training",
+    "AfterQuery",
     "Shortcut",
-    "Fundamental Research",
   ],
   alternates: { canonical: "/" },
   openGraph: {
