@@ -2,10 +2,7 @@ import AsciiBackground from "../AsciiBackground";
 import { readings, Reading } from './readings';
 
 function formatDate(date: Date) {
-  const mm = String(date.getMonth() + 1).padStart(2, '0');
-  const dd = String(date.getDate()).padStart(2, '0');
-  const yy = String(date.getFullYear()).slice(2);
-  return `${mm}.${dd}.${yy}`;
+  return date.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
 }
 
 function ReadingItem({ reading }: { reading: Reading }) {
@@ -21,8 +18,7 @@ function ReadingItem({ reading }: { reading: Reading }) {
           {reading.title}
         </div>
         <p className='text-sm text-gray-600'>
-          {formatDate(reading.date)} | {reading.author}
-          {reading.source && <>{' | '}{reading.source}</>}
+          {formatDate(reading.date)}{reading.dateNote && <>{' '}{reading.dateNote}</>} | {reading.author}
         </p>
       </div>
     </a>
