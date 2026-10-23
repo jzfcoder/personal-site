@@ -52,10 +52,7 @@ export default function Home() {
             I previously spent time post-training at <span className='underline'><a href='https://afterquery.com' target='_blank'>AfterQuery</a></span> and building <span className='underline'><a href='https://shortcut.ai' target='_blank'>Shortcut.</a></span>
           </p>
           <p className='mt-4 max-w-md'>
-            You can find some of the things I've built <span className='underline'><a href='/portfolio'>here.</a></span>
-          </p>
-          <p className='mt-4 max-w-md'>
-            Some writing I've enjoyed is collected <span className='underline'><a href='/readings'>here.</a></span>
+            You can find some of the things I've built <span className='underline'><a href='/portfolio'>here</a></span>, and writing I've enjoyed <span className='underline'><a href='/readings'>here.</a></span>
           </p>
           <p className='mt-4 max-w-md'>
             I also enjoy <span className='underline'><a href='https://mitathletics.com/sports/mens-swimming-and-diving' target='_blank'>swimming</a></span> and
