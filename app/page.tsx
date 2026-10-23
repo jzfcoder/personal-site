@@ -55,6 +55,9 @@ export default function Home() {
             You can find some of the things I've built <span className='underline'><a href='/portfolio'>here.</a></span>
           </p>
           <p className='mt-4 max-w-md'>
+            Some writing I've enjoyed is collected <span className='underline'><a href='/readings'>here.</a></span>
+          </p>
+          <p className='mt-4 max-w-md'>
             I also enjoy <span className='underline'><a href='https://mitathletics.com/sports/mens-swimming-and-diving' target='_blank'>swimming</a></span> and
             any type of board sports in my spare time.
           </p>
